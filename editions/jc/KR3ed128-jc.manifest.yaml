@@ -24,12 +24,11 @@ assets:
   - {seq: 4, filename: KR3ed128_004-jc.yaml, hash: 'sha256:9b6440bf74ed53c59282be0870c87d16d36b98f1109741b801f470e13753dfc4'}
   - {seq: 0, filename: KR3ed128_000-jc.yaml, hash: 'sha256:5b55d96945648d9c68128e74344cace1b1a2da32cc8b899ebad3f9ba3d67519f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed128_000-jc.markers.yaml, hash: 'sha256:bbba11809ef9fd2e5af6741b77d0275bcd67e5ab7279c11deec7d455592c28aa'}
-  - {seq: 1, role: markers, filename: assets/KR3ed128_001-jc.markers.yaml, hash: 'sha256:e057b9ef80fc1e683d214cb424f3d457731147609656ad1153b9e9f6acf26df5'}
-  - {seq: 2, role: markers, filename: assets/KR3ed128_002-jc.markers.yaml, hash: 'sha256:a7ff5eb74df0743b97a5c250bf04419c06dc94212cbdbc9b48f0cebc70885ee6'}
-  - {seq: 3, role: markers, filename: assets/KR3ed128_003-jc.markers.yaml, hash: 'sha256:bad6dade77d798649125e11105b64429d10913b0f92d43eecdabf795cdb117db'}
-  - {seq: 4, role: markers, filename: assets/KR3ed128_004-jc.markers.yaml, hash: 'sha256:ccd0885459df2f7d84a17f56b7163bc8121b9641025c6e703a3f0e9c95d8e775'}
-  - {seq: 0, role: markers, filename: assets/KR3ed128_000-jc.markers.yaml, hash: 'sha256:bbba11809ef9fd2e5af6741b77d0275bcd67e5ab7279c11deec7d455592c28aa'}
+  - {seq: 0, role: markers, filename: assets/KR3ed128_000-jc.markers.yaml, hash: 'sha256:82b596b6b17f467c18f1b5151e999bb659e85b34ba53846df647a736310fa6c0'}
+  - {seq: 1, role: markers, filename: assets/KR3ed128_001-jc.markers.yaml, hash: 'sha256:f44cf5c7a8d2b115f98059d41d0caa12be56e8040eb403b7b7a99762146a3940'}
+  - {seq: 2, role: markers, filename: assets/KR3ed128_002-jc.markers.yaml, hash: 'sha256:f8cf910ae0d62b5cb4cfe8215b0f41ebefb11aa0f501420568076bbce9f73509'}
+  - {seq: 3, role: markers, filename: assets/KR3ed128_003-jc.markers.yaml, hash: 'sha256:71f50c9854bc9b90996a525bfa42cabe869562ab2ea028c299b50ac03b567bfc'}
+  - {seq: 4, role: markers, filename: assets/KR3ed128_004-jc.markers.yaml, hash: 'sha256:1bad7a0b8be992b2848d5960d5d60a4501c952f768cf6509898d66d1463ded5a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1521,4 +1520,4 @@ table_of_contents:
   label: 雜方
   type: section
   level: 3
-hash: sha256:4b2b28b9e1a7b514f3dee351b555f3b2b62954f4e9ed89d8b94a546e3494f8bd
+hash: sha256:85e384946374df505fd59347209fa7979cbac599aa669a9f1bfb2ffe23611869
